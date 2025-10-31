@@ -1,0 +1,118 @@
+.home header h1{
+    color: white;
+    border: 8px solid #000000 ;
+    display: inline-block;
+    border-radius: 40px;
+    padding: 10px;
+}
+.home header{
+    background-color: green;
+    text-align: center;
+    width: 100%;
+    z-index: 1;
+    padding:35px;
+    position: fixed;
+    top:0;
+    left: 0;
+}
+.home{
+    background-color: #ffffff;
+    margin: 0;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.home img{
+    position: relative;
+    top: 120px;
+    height: 500px;
+    object-fit: cover;
+    display: inline-block;
+    vertical-align: top;
+    width:50%;
+    margin-top: 23px;
+}
+section{
+    white-space: nowrap;
+    display: flex;
+}
+nav{
+    margin-top: 120px;
+    background-color:aliceblue ;
+    position: sticky;
+    top:134px;
+    z-index: 10;
+}
+nav li{
+    display: inline-block;
+    font-size: 24px;
+    margin: 20px 150px;
+}
+nav li a{
+    color: black;
+    text-decoration: none;
+}
+nav li a:hover{
+    text-decoration: underline;
+}
+main p{
+    position: relative;
+    top: 120px;
+    line-height: 2em;
+    font-size: 20px;
+}
+main h2{
+    position:relative;
+    top:120px;
+    text-align: center;
+    font-size: 35px;
+}
+section.watering {
+    position: relative;
+    top:120px;
+    text-align: center;
+}
+.home footer{
+position: relative;
+top:280px;
+text-align: center;
+margin:29px 0;
+}
+
+footer p{
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+footer p::first-letter{
+    color: red;
+}
+footer input{
+    border-radius: 28px;
+    margin:20px 10px;
+    padding:7px 12px;
+    outline: none;
+    border: none;
+    background-color: #ece9e9;
+}
+form input:focus{
+    border: 3px dashed #740274;
+}
+form input[type="email"]:valid{
+    border: 3px solid green;
+}
+form input[type="text"]:valid{
+    border: 3px solid green;
+}
+.ptag{
+    position: relative;
+    top: 300px;
+    text-align: center;
+    width: 100%;
+    background-color: red;
+    color: white;
+    padding: 15px;
+    font-size: 30px;
+}
+
